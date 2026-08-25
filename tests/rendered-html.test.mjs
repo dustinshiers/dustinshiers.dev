@@ -5,7 +5,7 @@ const routes = [
   {
     path: "/",
     title: "Dustin Shiers — Systems, AI &amp; Automation",
-    text: "calm under pressure",
+    text: "practical intelligence",
     includesSiteImage: true,
   },
   {

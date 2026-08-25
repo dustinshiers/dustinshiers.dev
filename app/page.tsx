@@ -32,7 +32,7 @@ export default function Home() {
         <div className="heroCopy">
           <p className="kicker">Systems · AI · Automation</p>
           <h1>
-            Building useful systems that are <em>calm under pressure.</em>
+            Building useful systems with <em>practical intelligence.</em>
           </h1>
           <p className="lede">
             I’m Dustin Shiers. I build practical AI workflows, resilient
