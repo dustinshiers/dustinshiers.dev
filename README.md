@@ -9,9 +9,6 @@ Public portfolio and application-policy site for Dustin Shiers.
 - `/hermes-backup/privacy` — Google Drive integration privacy policy
 - `/hermes-backup/terms` — application terms of use
 
-The site intentionally contains no private infrastructure configuration,
-credentials, access tokens, backup data, or analytics.
-
 ## Development
 
 Requires Node.js 22.13 or newer.
